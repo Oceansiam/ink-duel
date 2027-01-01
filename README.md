@@ -14,6 +14,9 @@ More about the game and its inspiration is on the **About** page inside the game
 
 - 15 weapons, most of them with several styles
 - Two chapters, two bosses and several difficulties
+- Online duels with a friend: create a room and share the code
+- A Circus event with its own performers and boss
+- Ranged weapons and a roll to dodge them
 - A training dojo and a 2-player mode on the same screen
 - Character customization
 - English, Thai and Chinese
@@ -25,11 +28,12 @@ More about the game and its inspiration is on the **About** page inside the game
 |---|---|
 | A / D | Move (double-tap to dash) |
 | W | Jump |
-| S | Crouch |
+| S | Crouch (hold and double-tap A / D to roll) |
 | J | Strike |
 | K | Kick |
 | L | Block |
 | I | Ink Burst |
+| O | Throw (once unlocked) |
 | Esc | Pause |
 
 Combine J with forward, back or down for different moves. On a phone, use the joystick and the buttons on the screen.
@@ -37,3 +41,5 @@ Combine J with forward, back or down for different moves. On a phone, use the jo
 ## Running it yourself
 
 The whole game is one file. Download `index.html` and open it in a browser.
+
+Online duels use [PeerJS](https://peerjs.com) (MIT License) to connect the two players.
